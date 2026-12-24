@@ -10,6 +10,14 @@
         <a class="nav-link" href="/listings">All Listings</a>
         <a class="nav-link" href="/listings/new">Add New Listing</a>
       </div>
+      <% if(!currUser) { %> 
+      <button class="signupbtn" onclick="window.location.href='/signup'">Sign Up</button>
+      <button class="loginbtn" onclick="window.location.href='/login'">Login</button>
+      <%} %>
+
+      <% if(currUser) { %> 
+      <button class="logoutbtn ms-auto" onclick="window.location.href='/logout'">Logout</button>
+       <%} %>
     </div>
   </div>
 </nav>

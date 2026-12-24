@@ -115,7 +115,8 @@ h2 {
 }
 
 .btn.btn-dark{
-  background-color: #fe424d;
+  /* background-color: #fe424d; */
+  background: linear-gradient(to right, #FF385C 0%, #F5326F 60%, #E91E63 100%);
   border: none !important;
 }
 
@@ -139,10 +140,6 @@ h2 {
   margin-bottom: 15px;
 }
 
-/* .edit-btn {
-  background-color: #222222 !important;
-} */
-
 .card-text {
   margin-top: 10px;
 }
@@ -151,4 +148,43 @@ h2 {
       display: flex;
       justify-content: center;
       align-items: center;
+}
+
+.signupbtn {
+  background: linear-gradient(to right, #FF385C 0%, #F5326F 60%, #E91E63 100%);
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 20px;
+  border: none;               /* gray border hata diya */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left : 50rem;
+}
+
+.loginbtn{
+  background: #FF385C;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 22px;
+  border: none;               /* gray border hata diya */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left : 25px;
+}
+
+.logoutbtn{
+  background: #FF385C;
+  color: #fff;
+  font-weight: 600;
+  padding: 8px 22px;
+  border: none;               /* gray border hata diya */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left : 20px;
 }
