@@ -138,10 +138,17 @@ h2 {
 
 .show-h2 {
   margin-bottom: 15px;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+  color: #222;
 }
 
 .card-text {
   margin-top: 10px;
+  font-size: 19px;
+  font-weight: 400;
 }
 
 .two-btns{
