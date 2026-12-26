@@ -45,7 +45,6 @@ router.get("/:id",wrapAsync(async(req,res)=>{
         req.flash("error","Listing you are requested for does not exist!!");
         res.redirect("/listings");
     }
-    console.log(searchData);
     res.render("listings/show.ejs",{listing : searchData});
 }));
 
