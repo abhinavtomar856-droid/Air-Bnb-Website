@@ -21,16 +21,20 @@
                 </div>
             </div>
             
-
+            <% if(currUser && listing.owner._id.equals(currUser._id)) { %>
             <div class="two-btns">
                 <a href="/listings/<%=listing._id%>/edit" class="btn btn-dark edit-btn">Edit this Listing</a>
                 <form method="POST" action="/listings/<%=listing._id%>?_method=DELETE">
                     <button class="btn btn-dark show-btn" style="margin-left: 2vh; margin-top: 2.3vh;">Delete Listing</button>
                 </form>
             </div>
+            <% } %>
+
 
             <div class="col-8 offset-3">
                 <hr>
+
+                <% if(currUser) {%>
                 <h4><b>Leave a review</b></h4>
                 <form action="/listings/<%=listing._id%>/reviews" method="POST" novalidate class="needs-validation">
                     <div>
@@ -46,12 +50,15 @@
                     <button class="btn btn-outline-dark mb-3 mt-3">Submit</button>
                 </form>
                 <hr>
-                <h4><b>All Reviews</b></h4>
+                <% } %>
+
+                <h4><b>All reviews about listing</b></h4>
+                <br>
                 <div class="row">
                 <% for(review of listing.reviews){ %>
                 <div class="card col-5 ms-3 mb-3">
                     <div class="card-body">
-                        <h4 class="card-title">Abhinav Tomar</h4>
+                        <h4 class="card-title"><%=review.author.username %></h4>
                         <div class="card-text"> <%=review.comments%> </div>
                         <div class="card-text"> <%=review.rating%> stars</div>
                     </div>

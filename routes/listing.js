@@ -26,7 +26,12 @@ router.post("/",isLoggedIn,validateListing,wrapAsync (async(req,res,next) =>{
 //Show Route
 router.get("/:id",wrapAsync(async(req,res)=>{
     let {id} = req.params;
-    let searchData = await listing.findById(id).populate("reviews").populate("owner");
+    let searchData = await listing.findById(id)
+        .populate({
+            path: "reviews",
+            populate: { path: "author" }
+        })
+        .populate("owner");
     if(!searchData){
         req.flash("error","Listing you are requested for does not exist!!");
         res.redirect("/listings");
