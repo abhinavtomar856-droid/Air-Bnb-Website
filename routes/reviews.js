@@ -7,7 +7,7 @@ const listing = require("../models/listing.js");
 const {validateReview,isLoggedIn,isReviewAuthor} = require("../middleware.js")
 
 //Review Route
-router.post("/",isLoggedIn,isReviewAuthor,validateReview, wrapAsync(async(req,res) =>{
+router.post("/",isLoggedIn,validateReview, wrapAsync(async(req,res) =>{
     let ListingDoc = await listing.findById(req.params.id);
     let newReview = new Review(req.body.review);
     newReview.author = req.user._id;
