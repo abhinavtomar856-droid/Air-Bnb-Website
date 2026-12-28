@@ -25,6 +25,11 @@ body {
 .navbar-nav a {
   font-weight: 600;
   font-size: 1rem;
+  font-size: 17px;
+}
+
+.navbar-brand i {
+  font-size : 30px;
 }
 
 .f-info-links a {
@@ -72,6 +77,7 @@ h2 {
   font-family: serif;
   font-size: larger;
   font-weight: 500;
+  font-size: 21px;
 }
 
 .listing-card {
@@ -195,4 +201,8 @@ h2 {
   cursor: pointer;
   transition: all 0.2s ease;
   margin-left : 20px;
+}
+
+.listing-img{
+  height: 245px;
 }
